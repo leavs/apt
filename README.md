@@ -47,3 +47,5 @@ python3 build_repo.py
 ```
 
 输出为 `build/site/`，不提交构建产物到 Git。
+
+OK
